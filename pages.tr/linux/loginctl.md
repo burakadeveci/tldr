@@ -1,6 +1,6 @@
 # loginctl
 
-> Systemd oturum açma yöneticisini yönet.
+> systemd oturum açma yöneticisini yönet.
 > Ayrıca bakınız: `lslogins`.
 > Daha fazla bilgi için: <https://www.freedesktop.org/software/systemd/man/latest/loginctl.html>.
 
