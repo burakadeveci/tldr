@@ -18,7 +18,7 @@
 
 - Bir ondalıklı sayıyı Unicode Euro işaretiyle yazdır:
 
-`printf "{{€ %.2f\n}}" {{123.4}}`
+`printf "{{\u20AC %.2f\n}}" {{123.4}}`
 
 - Ortam değişkenleriyle oluşturulmuş bir metin iletisi yazdır:
 

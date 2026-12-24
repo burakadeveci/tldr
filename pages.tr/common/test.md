@@ -27,7 +27,7 @@
 
 - `test` komutunu bir koşul ifadesinde kullan:
 
-`if test -f "{{yol/dosya}}"; then echo "Dosya var"; else echo "Dosya yok"; fi`
+`if test -f "{{yol/dosya}}"; then echo "File exists"; else echo "File does not exist"; fi`
 
 - Yardımı görüntüle:
 
